@@ -9,7 +9,7 @@
 | Platform | Link |
 |----------|------|
 | 🌐 **Live Web Game** | https://rishabh71206.github.io/TukTukTurbo/ |
-| 📦 **Android APK** | Build from `android/` folder (see below) |
+| 🤖 **Android APK** | [Download APK](https://github.com/rishabh71206/TukTukTurbo/releases/latest/download/TukTukTurbo.apk) |
 | ⬇️ **Download HTML** | [index.html](index.html) — works offline in any browser |
 
 ## 🕹️ Controls
@@ -33,9 +33,11 @@
 
 ## 🤖 Android APK
 
-The `android/` folder contains a ready-to-build **Kotlin WebView app** with the game bundled inside (fully offline).
+**Direct download:** [TukTukTurbo.apk](https://github.com/rishabh71206/TukTukTurbo/releases/latest/download/TukTukTurbo.apk) — built automatically by GitHub Actions on every push.
 
-**Build steps:**
+The `android/` folder also contains a ready-to-build **Kotlin WebView app** with the game bundled inside (fully offline).
+
+**Manual build steps:**
 1. Open the `android/` folder in **Android Studio**
 2. Let Gradle sync, then **Build → Build APK(s)**
 3. APK output: `android/app/build/outputs/apk/release/app-release.apk`
